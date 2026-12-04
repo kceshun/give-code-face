@@ -10,4 +10,4 @@ The same five test inputs were used in the Python program and the web applicatio
 | 4 | 0 | 100 | 50 | F-Fail, A-Pass, D-Pass, Average: 50.0, Overall: Fail | F-Fail, A-Pass, D-Pass, Average: 50.0, Overall: Fail | Yes |
 | 5 | 105 | 70 | 60 | Invalid score warning | Invalid score warning | Yes |
 ## Application link
-[Open Grade Checker](https://kceshun.github.io/give-code-face/)
+[Open Grade Checker](https://kceshun.github.io/give-code-face/index.html)
