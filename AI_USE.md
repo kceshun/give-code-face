@@ -1,4 +1,4 @@
-Platform used: Claud.ai
+Platform used: Claud.ai.
 
 Prompts in order:
 1.	Here is my python program. Build a simple, mobile-friendly web page that does exactly the same thing. Keep every rule, number, grading range and condition from my python code the same. Provide an input field where the user can enter their score. Include a "Check Grade" button that allows the user to submit their score. Display the corresponding grade and message based on the conditions in my Python program. Handle invalid scores exactly as my Python program does. Make the interface simple, clean, readable and easy to use on both mobile phones and computers. Use HTTML, CSS and JavaScript to build the web page. Do not add new features or change the original logic of my program. Provide the complete working code in a single HTML file. Here is my python program: #Grade Checker Program
@@ -6,11 +6,11 @@ math_score = int(input("Enter your grade for math: "))
 computing_score = int(input("Enter your grade for computing: "))
 fde_score = int(input("Enter your grade for FDE: "))
 
-# Check for invalid scores
+#Check for invalid scores
 if math_score < 0 or math_score > 100 or computing_score < 0 or computing_score > 100 or fde_score < 0 or fde_score > 100:
 
   print("Invalid score. Scores must be between 0 and 100.")
-    exit()
+  exit()
     
 #Determine Mathematics grade
 
