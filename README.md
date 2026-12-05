@@ -2,7 +2,7 @@
 **Name:** Kukua Eshun
 **Cohort:** A
 **Chosen Brief:** Grade Checker
-## How to run the Python Program
+## How to run main.py
 1. Download the main.py file from this repository.
 2. Open the file using Python IDLE.
 3. Press F5 to run the program.
