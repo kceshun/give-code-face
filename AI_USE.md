@@ -6,7 +6,7 @@ math_score = int(input("Enter your grade for math: "))
 computing_score = int(input("Enter your grade for computing: "))
 fde_score = int(input("Enter your grade for FDE: "))
 
-#Check for invalid scores
+# Check for invalid scores
 if math_score < 0 or math_score > 100 or computing_score < 0 or computing_score > 100 or fde_score < 0 or fde_score > 100:
 
   print("Invalid score. Scores must be between 0 and 100.")
