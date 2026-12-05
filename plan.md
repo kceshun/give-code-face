@@ -1,5 +1,5 @@
 Pseudocode
-
+```
 START
 
     INPUT Mathematics score
@@ -70,3 +70,4 @@ START
     ENDIF
 
 STOP
+```
